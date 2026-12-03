@@ -22,6 +22,7 @@ jobs:
     uses: ./.github/workflows/update-citations.yaml
     secrets: inherit
 
-  build-site:
-    needs: update-citations
-    uses: ./.github/workflows/build-site.yaml
+build-site:
+  needs: update-citations
+  if: ${{ always() && (needs.update-citations.result == 'success' || needs.update-citations.result == 'skipped') }}
+  uses: ./.github/workflows/build-site.yml
