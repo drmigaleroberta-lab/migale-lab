@@ -1,5 +1,7 @@
 # site properties and page defaults
 title: Migale Lab
+url: "https://drmigaleroberta-lab.github.io"
+baseurl: "/migale-lab"
 subtitle: Gonadal Development and Gamete Biology Group
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
 header: images/background.jpg
